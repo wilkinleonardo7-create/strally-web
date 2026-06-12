@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #106353;
+  --color-primary-dark: #0d2d2d;
+  --color-accent: #B2E67B;
+  --color-background: #FFFAE6;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFAE6;
+  color: #0d2d2d;
+}
