@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import PageHero from "@/components/PageHero"
+import Footer from "@/components/Footer"
 import { WHATSAPP_URL } from "@/lib/constants"
 
 export const metadata: Metadata = {
@@ -118,6 +119,7 @@ export default function NosotrosPage() {
           </div>
         </div>
       </section>
+      <Footer />
     </>
   )
 }

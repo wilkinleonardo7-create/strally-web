@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Image from "next/image"
 import PageHero from "@/components/PageHero"
+import Footer from "@/components/Footer"
 import { POSTS } from "./data"
 
 export const metadata: Metadata = {
@@ -56,6 +57,7 @@ export default function BlogPage() {
           ))}
         </div>
       </section>
+      <Footer />
     </>
   )
 }
